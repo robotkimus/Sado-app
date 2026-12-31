@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30 23:00",
+ "updated": "2026-12-31 10:00",
  "items": [
+  {
+   "headline": "BlackRock Crosses 5% Stake Threshold in Tieto",
+   "summary": "BlackRock, Inc. has reported crossing the 5% ownership threshold in Tieto, according to recent market disclosures.",
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/blackrock-crosses-over-5-stake-threshold-in-tieto-ce7959d8de8dfe20",
+   "created_at": "2026-12-30T21:31:54Z",
+   "symbols": [
+    "BLK"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "Quantum X Labs Validates Encryption Technology via Amazon Braket",
+   "summary": "Quantum X Labs successfully completed an end-to-end encryption experiment on a quantum processor accessed through Amazon's cloud-based quantum computing service, Amazon Braket.",
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats",
+   "created_at": "2026-12-30T20:01:23Z",
+   "symbols": [
+    "AMZN"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "BlackRock, Inc. Increases Stake in Hollywood Bowl Group",
+   "summary": "BlackRock, Inc. has increased its stake in Hollywood Bowl Group to 5.10% from 5.07%.",
+   "source": "fiscal.ai",
+   "url": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/holding-s-in-company/9948969",
+   "created_at": "2026-12-30T14:31:41Z",
+   "symbols": [
+    "BLK"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "Oracle Secures Financing for OpenAI AI Chips",
+   "summary": "Oracle has arranged a loan of up to $15.7 billion from Broadcom to purchase custom-designed AI chips developed by Microsoft-backed OpenAI.",
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008841930/market-chatter-oracle-arranges-up-to-15-7-billion-loan",
+   "created_at": "2026-12-30T14:31:21Z",
+   "symbols": [
+    "MSFT"
+   ],
+   "image": ""
+  },
   {
    "headline": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
    "summary": "Itau BBA has revised its price target for NVIDIA Corporation, lowering it from $256 to $168.",
@@ -123,321 +167,277 @@
    "image": ""
   },
   {
-   "headline": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
-   "summary": "Microsoft CEO Satya Nadella urged the technology industry to prioritize value creation over a mere technology race, emphasizing the need for robust AI governance and human oversight.",
+   "headline": "Lockheed Martin Unit Awarded US Air Force Contract Modification",
+   "summary": "A business unit of Lockheed Martin Corporation has been awarded a contract modification by the U.S. Air Force.",
    "source": "fiscal.ai",
-   "url": "https://www.moomoo.com/news/post/1008665590/who-owns-the-golden-age-of-ai-microsoft-ceo-urges",
-   "created_at": "2026-12-28T20:01:30Z",
+   "url": "https://www.marketscreener.com/news/lockheed-martin-unit-awarded-us-air-force-contract-modification-ce7959d9d98af325",
+   "created_at": "2026-12-31T00:03:24Z",
    "symbols": [
-    "MSFT"
+    "LMT"
    ],
    "image": ""
   },
   {
-   "headline": "President Trump Allows Legislation Restricting AI Chip Exports to China to Become Law",
-   "summary": "President Donald Trump announced he will allow legislation restricting the export of advanced AI chips to China and other adversaries to become law without his signature.",
+   "headline": "Snowflake Executives Report Recent Stock Sales",
+   "summary": "Several Snowflake Inc. executives, including the Chief Revenue Officer, Senior Vice President of Engineering, and Chief Accounting Officer, recently sold shares of company stock.",
    "source": "fiscal.ai",
-   "url": "https://www.barchart.com/story/news/9451252/u-s-futures-slip-as-looming-chip-curbs-cuba-strike-sour-sentiment",
-   "created_at": "2026-12-28T14:31:33Z",
+   "url": "https://www.moomoo.com/th/options/SNOW261231P375000-US/news?chain_id=Name1K9-3FXPhg.1lj6c20&global_content=%7B%22promote_id%22%3A20742,%22sub_promote_id%22%3A16,%22f%22%3A%22www.moomoo.com%2Fth%2Fstock%2FNET-US%22%7D",
+   "created_at": "2026-12-31T00:02:07Z",
    "symbols": [
-    "AVGO"
+    "SNOW"
    ],
    "image": ""
   },
   {
-   "headline": "US Policy Developments Regarding AI Chip Export Controls",
-   "summary": "President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.",
+   "headline": "General Electric Awarded $169.9 Million US Army Contract Modification",
+   "summary": "General Electric Company has been awarded a $169.9 million contract modification by the U.S. Army for services related to its aerospace operations.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655",
-   "created_at": "2026-12-28T13:01:30Z",
+   "url": "https://www.marketscreener.com/news/general-electric-awarded-169-9-million-army-contract-modification-ce7959d9d98af625",
+   "created_at": "2026-12-31T00:02:07Z",
    "symbols": [
-    "NVDA"
+    "GE"
    ],
    "image": ""
   },
   {
-   "headline": "Amazon Reports Progress in Combating Fake Reviews",
-   "summary": "Amazon has provided an update on its ongoing efforts to eliminate fake reviews, reporting that it blocked hundreds of millions of fraudulent assessments this year using automated detection software.",
+   "headline": "Goldman Sachs Reduces Stake in Ingenia Communities Group",
+   "summary": "The Goldman Sachs Group, Inc. reduced its holdings in Ingenia Communities Group from 7.59% to 6.5%, according to an Australian bourse filing.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
-   "created_at": "2026-12-28T12:31:30Z",
+   "url": "https://www.marketscreener.com/news/ingenia-communities-group-says-goldman-sachs-reduces-stake-ce7959d9d988f124",
+   "created_at": "2026-12-31T00:02:06Z",
    "symbols": [
-    "AMZN"
+    "GS"
    ],
    "image": ""
   },
   {
-   "headline": "Andhra Pradesh High Court Issues Notices Regarding Land Allocation to Tata Consultancy Services",
-   "summary": "The Andhra Pradesh High Court has issued notices concerning the allocation of government land to Tata Consultancy Services, with further proceedings scheduled for February 2027.",
+   "headline": "Competitive Landscape Shifts Impacting Micron Technology",
+   "summary": "Micron Technology faces increased competitive pressure following the removal of ChangXin Memory Technologies from a U.S. blacklist and a major equipment investment by rival SK Hynix.",
    "source": "fiscal.ai",
-   "url": "https://telugufeed.com/ap-high-court-notices-avanti-warehousing-50-acres-land-allotment-pendurthi-visakhapatnam-pil/",
-   "created_at": "2026-12-30T13:31:40Z",
+   "url": "https://www.barchart.com/story/news/9482175/micron-stock-737-earnings-growth-and-still-selling-off-wall-street-sees-solid-upside",
+   "created_at": "2026-12-31T00:02:06Z",
    "symbols": [
-    "TCS"
+    "MU"
    ],
    "image": ""
   },
   {
-   "headline": "Samsung Biologics and Union Reach Tentative Wage Agreement",
-   "summary": "Samsung Biologics has reached a tentative wage agreement with its labor union, potentially resolving a yearlong labor dispute.",
+   "headline": "Global Interactive Technologies Launches Monthly Subscriptions for Official Fan Clubs on Faning",
+   "summary": "Global Interactive Technologies, Inc. has introduced a monthly subscription model for official fan clubs on its Faning platform, allowing K-pop agencies to offer paid memberships globally.",
    "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/samsung-biologics-union-reach-tentative-wage-agreement-may-end-yearlong-dispute-shares-rise-4-ce7959d8df8ff021",
-   "created_at": "2026-12-30T13:02:54Z",
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428065/0/en/global-interactive-technologies-launches-monthly-subscriptions-for-official-fan-clubs-on-faning.html",
+   "created_at": "2026-12-31T00:01:55Z",
    "symbols": [
-    "207940"
+    "GITS"
    ],
    "image": ""
   },
   {
-   "headline": "Poste Italiane Acquires 20% Stake in Polo Strategico Nazionale",
-   "summary": "Poste Italiane has acquired a 20% equity stake in the Polo Strategico Nazionale (PSN), a key national digital infrastructure project.",
+   "headline": "Linkage Global Advances U.S. Market Feasibility Assessment for AI-Enabled Acoustic Wellness Solutions",
+   "summary": "Linkage Global Inc. has moved its U.S. market feasibility assessment for AI-enabled acoustic wellness solutions into its second phase and initiated preliminary discussions with potential partners.",
    "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/leonardo-spa-raises-stake-in-polo-strategico-nazionale-to-35-poste-italiane-acquires-20-ce7959d8df80f622",
-   "created_at": "2026-12-30T13:02:51Z",
+   "url": "https://www.morningstar.com/news/globe-newswire/9903278/linkage-global-reports-continued-progress-in-us-market-feasibility-assessment-for-ai-enabled-acoustic-wellness-solutions",
+   "created_at": "2026-12-31T00:01:54Z",
    "symbols": [
-    "PST"
+    "UZX"
    ],
    "image": ""
   },
   {
-   "headline": "Schouw & Co. Announces New Share Buy-Back Programme of up to DKK 250 Million",
-   "summary": "Schouw & Co. has announced the initiation of a new share buy-back programme with a value of up to DKK 250 million.",
+   "headline": "Guyana Receives $400 Million Payment from ExxonMobil for Flaring",
+   "summary": "The government of Guyana has received a $400 million payment from ExxonMobil related to gas flaring activities.",
    "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/quote/stock/AKTIESELSKABET-SCHOUW-CO-1413014/news/Schouw-Co-to-initiate-share-buy-back-programme-of-up-to-DKK-250-million-55027270/?utm_medium=RSS&utm_source=googlenews&utm_content=20261230",
-   "created_at": "2026-12-30T13:02:35Z",
+   "url": "https://caribbeannewsglobal.com/category/tie-business/eco-energy/page/38/",
+   "created_at": "2026-12-31T00:01:40Z",
    "symbols": [
-    "SCHO"
+    "XOM"
    ],
    "image": ""
   },
   {
-   "headline": "Schouw & Co. Concludes Share Buy-Back Programme",
-   "summary": "Schouw & Co. has completed its share buy-back programme initiated on 10 November 2026, reaching a total of 2,945,002 treasury shares.",
+   "headline": "Falco Resources Closes Senior Debt Transactions With OR Royalties and Glencore Canada",
+   "summary": "Falco Resources Ltd. has successfully closed the previously announced amendments to extend the maturity dates of two existing secured convertible financings with OR Royalties Inc. and Glencore Canada ",
    "source": "fiscal.ai",
-   "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/schouw-co-share-buy-back-programme-week-52-2026/2499051",
-   "created_at": "2026-12-30T13:02:35Z",
+   "url": "https://stockhouse.com/news/newswire/2026/12/30/falco-resources-closes-or-royalties-and-glencore-debt-amendments",
+   "created_at": "2026-12-30T23:05:26Z",
    "symbols": [
-    "SCHO"
+    "OR"
    ],
    "image": ""
   },
   {
-   "headline": "Saipem Secures $3 Billion Offshore Contract in Sub-Saharan Africa",
-   "summary": "Saipem S.p.A. has been awarded a major $3 billion contract for engineering, procurement, construction, and installation (EPCI) services in Sub-Saharan Africa.",
+   "headline": "Liberty Energy Confirms Two Energy Services Agreements Signed in December",
+   "summary": "Liberty Energy Inc. has confirmed the signing of two energy services agreements during the month of December 2026.",
    "source": "fiscal.ai",
-   "url": "https://www.milanofinanza.it/news/saipem-maxi-contratto-da-3-miliardi-in-africa-subsahariana-202612300725228599",
-   "created_at": "2026-12-30T13:02:34Z",
+   "url": "https://www.marketscreener.com/news/liberty-energy-confirms-two-energy-services-agreements-signed-in-december-ce7959d9d98bf526",
+   "created_at": "2026-12-30T23:02:44Z",
    "symbols": [
-    "SPM"
+    "LBRT"
    ],
    "image": ""
   },
   {
-   "headline": "Saipem Signs Letters of Intent for Onshore Project in Sub-Saharan Africa",
-   "summary": "Saipem has signed letters of intent for an onshore project in Sub-Saharan Africa, with the company's share of the contract valued at $312 million.",
+   "headline": "Sun Communities Insider Sells Shares Worth $637,755",
+   "summary": "A Sun Communities, Inc. insider has sold company shares valued at $637,755, according to a recent SEC filing.",
    "source": "fiscal.ai",
-   "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-saipem-intermonte-conferma-outperform-202612301124014123",
-   "created_at": "2026-12-30T13:02:34Z",
+   "url": "https://in.marketscreener.com/news/sun-communities-insider-sold-shares-worth-637-755-according-to-a-recent-sec-filing-ce7959d8d18ff32d",
+   "created_at": "2026-12-30T23:02:19Z",
    "symbols": [
-    "SPM"
+    "SUI"
    ],
    "image": ""
   },
   {
-   "headline": "Vestas Secures 600 MW Wind Turbine Supply Order for Asia-Pacific Project",
-   "summary": "Vestas Wind Systems A/S has announced a new supply-only contract to provide wind turbines with a combined capacity of 600 megawatts for an undisclosed offshore wind project in the Asia-Pacific region.",
+   "headline": "DXC Technology's Italian Unit Targeted by Cyberattack",
+   "summary": "DXC Technology's Italian operations have been impacted by a cyberattack, affecting approximately 30 financial firms.",
    "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/vestas-wind-systems-to-deliver-600-mw-wind-turbines-for-asia-pacific-project-ce7959d8df80f521",
-   "created_at": "2026-12-30T13:02:30Z",
+   "url": "https://www.marketscreener.com/news/dxc-s-italian-unit-hit-by-cyberattack-affecting-about-30-financial-firms-ce7959d8d08cf021",
+   "created_at": "2026-12-30T23:02:19Z",
    "symbols": [
-    "VWS"
+    "DXC"
    ],
    "image": ""
   },
   {
-   "headline": "Iberdrola Announces €6 Billion Grid Investment Plan for Spain (2027-2030)",
-   "summary": "Iberdrola has established a €6 billion budget for its Spanish electricity grid infrastructure for the 2027-2030 period, involving collaboration with 300 suppliers.",
+   "headline": "Sterling Infrastructure Insider Purchases Shares Worth $296,607",
+   "summary": "A company insider at Sterling Infrastructure, Inc. acquired shares of the company's stock valued at $296,607, as disclosed in a recent SEC filing.",
    "source": "fiscal.ai",
-   "url": "https://esgnews.com/corporate-sustainability-brief-december-29-2026/",
-   "created_at": "2026-12-30T13:02:25Z",
+   "url": "https://www.marketscreener.com/news/sterling-infrastructure-insider-bought-shares-worth-296-607-according-to-a-recent-sec-filing-ce7959d8d08cfe2c",
+   "created_at": "2026-12-30T23:02:18Z",
    "symbols": [
-    "IBE"
+    "STRL"
    ],
    "image": ""
   },
   {
-   "headline": "Oberbank AG Expands Investor Relations Activities to Germany",
-   "summary": "Oberbank AG is extending its investor relations efforts into Germany to broaden its investor base, citing its active business operations in the country.",
+   "headline": "VeriSign Insider Sold Shares Worth $343,370",
+   "summary": "A VeriSign, Inc. insider sold company shares valued at $343,370, according to a recent SEC filing reported on December 30, 2026.",
    "source": "fiscal.ai",
-   "url": "https://irw-press.com/de/dividendenkick-made-in-austria/",
-   "created_at": "2026-12-30T13:02:09Z",
+   "url": "https://www.marketscreener.com/news/verisign-insider-sold-shares-worth-343-370-according-to-a-recent-sec-filing-ce7959d9d989f222",
+   "created_at": "2026-12-30T23:02:18Z",
    "symbols": [
-    "OBS"
+    "VRSN"
    ],
    "image": ""
   },
   {
-   "headline": "Stadler Rail to Maintain 93 Trains in Hungary",
-   "summary": "Stadler Rail has secured a contract to provide maintenance services for a fleet of 93 trains in Hungary.",
+   "headline": "Halper Sadeh LLC Investigates Ionis Pharmaceuticals, Inc. for Potential Breaches of Fiduciary Duties",
+   "summary": "The investor rights law firm Halper Sadeh LLC has launched an investigation into Ionis Pharmaceuticals, Inc. regarding potential breaches of fiduciary duties by certain officers and directors.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/stadler-rail-aktie-in-rot-konzern-wartet-kuenftig-93-zuege-fuer-ungarn-1036856375",
-   "created_at": "2026-12-30T13:02:06Z",
+   "url": "https://www.prnewswire.com/news-releases/ions-stock-alert-halper-sadeh-llc-investigates-ionis-pharmaceuticals-inc-for-potential-breaches-of-fiduciary-duties-302976490.html",
+   "created_at": "2026-12-30T23:02:13Z",
    "symbols": [
-    "SRAIL"
+    "IONS"
    ],
    "image": ""
   },
   {
-   "headline": "Israeli Shipping Authority Recommends Rejection of Hapag-Lloyd's Revised ZIM Acquisition Offer",
-   "summary": "Israel's shipping authority has advised against the latest acquisition proposal from Hapag-Lloyd for the Israeli shipping company ZIM, citing ongoing concerns regarding the $4.2 billion deal.",
+   "headline": "Cinemark Announces Record-Breaking Domestic Box Office Performance for 2026",
+   "summary": "Cinemark Holdings, Inc. reported that 2026 was the highest-grossing domestic box office year in the company's history.",
    "source": "fiscal.ai",
-   "url": "https://www.wallstreet-online.de/aktien/zim-integrated-shipping-services-aktie",
-   "created_at": "2026-12-30T13:02:06Z",
+   "url": "https://ir.cinemark.com/news-events/press-releases/detail/657/cinemark-celebrates-best-domestic-box-office-year-in",
+   "created_at": "2026-12-30T23:02:13Z",
    "symbols": [
-    "HLAG"
+    "CNK"
    ],
    "image": ""
   },
   {
-   "headline": "Wolters Kluwer Completes Acquisition of AgileMD",
-   "summary": "Wolters Kluwer N.V. has finalized the acquisition of AgileMD, a clinical decision support platform.",
+   "headline": "Liftoff Mobile Insider Sold Shares Worth $309,672",
+   "summary": "An insider at Liftoff Mobile, Inc. sold shares of the company's stock valued at $309,672, according to a recent SEC filing.",
    "source": "fiscal.ai",
-   "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
-   "created_at": "2026-12-30T13:02:04Z",
+   "url": "https://www.marketscreener.com/news/liftoff-mobile-insider-sold-shares-worth-309-672-according-to-a-recent-sec-filing-ce7959d8df80fe22",
+   "created_at": "2026-12-30T23:02:13Z",
    "symbols": [
-    "WKL"
+    "LFTO"
    ],
    "image": ""
   },
   {
-   "headline": "Volkswagen Group Expands Partnership with XPENG for AI Technology",
-   "summary": "Volkswagen Group is utilizing XPENG's Turing AI chip and VLA 2.0 model in jointly developed vehicle models, with the partnership now extending into heavy-duty and industrial applications.",
+   "headline": "Caris Life Sciences to Join S&P SmallCap 600 Index",
+   "summary": "Caris Life Sciences, Inc. has been selected to join the S&P SmallCap 600 index, replacing NCR Atleos.",
    "source": "fiscal.ai",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428484/0/th/xenith-%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD-xpeng-%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%81%E0%B8%A5%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A-senior-auto-%E0%B9%81%E0%B8%A5%E0%B8%B0-joynext-%E0%B9%80%E0%B8%A3%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B3%E0%B8%8A%E0%B8%B4%E0%B8%9B-turing-ai-%E0%B8%82%E0%B8%AD%E0%B8%87-xpeng-%E0%B9%84%E0%B8%9B%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%9E%E0%B8%B2%E0%B8%93%E0%B8%B4%E0%B8%8A%E0%B8%A2%E0%B9%8C.html",
-   "created_at": "2026-12-30T13:01:59Z",
+   "url": "https://www.marketscreener.com/news/caris-life-sciences-to-join-s-p-smallcap-600-index-ce7959d9d98af624",
+   "created_at": "2026-12-30T23:02:12Z",
    "symbols": [
-    "VOW3"
+    "CAI"
    ],
    "image": ""
   },
   {
-   "headline": "FLSmidth Announces Executive Leadership Changes",
-   "summary": "FLSmidth & Co. A/S confirmed that Alanas Kraujalis will assume the role of President of the Crushing, Sizing & Screening Business Line effective January 1, 2027.",
+   "headline": "CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott",
+   "summary": "CCC Intelligent Solutions Holdings Inc. announced that its stockholders have voted to approve the company's previously announced acquisition by investment firms GTCR and Elliott Investment Management.",
    "source": "fiscal.ai",
-   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428390/0/en/flsmidth-alanas-kraujalis-assumes-the-role-of-president-of-flsmidth-s-new-crushing-sizing-screening-business-line.html",
-   "created_at": "2026-12-30T13:01:58Z",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html",
+   "created_at": "2026-12-30T23:02:12Z",
    "symbols": [
-    "FLS"
+    "CCC"
    ],
    "image": ""
   },
   {
-   "headline": "Datadog Receives Analyst Coverage Updates from Mizuho and Morningstar",
-   "summary": "Mizuho Securities named Datadog a top software pick for 2027 while adjusting its price target, and Morningstar downgraded the company's economic moat rating.",
+   "headline": "Five9, Inc. Announces Inducement Award for New Employee",
+   "summary": "Five9, Inc. disclosed the grant of restricted stock units to a non-executive officer employee as a material inducement for employment.",
    "source": "fiscal.ai",
-   "url": "https://www.moomoo.com/ja/news/post/1008851925/succeed-or-fail-by-ai-software-leader-datadog-up-43",
-   "created_at": "2026-12-30T13:01:57Z",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications",
+   "created_at": "2026-12-30T23:02:11Z",
    "symbols": [
-    "DDOG"
+    "FIVN"
    ],
    "image": ""
   },
   {
-   "headline": "CTS EVENTIM Acquires München Ticket GmbH",
-   "summary": "CTS EVENTIM has acquired 100% of the shares of the Munich-based ticketing company München Ticket GmbH from the City of Munich.",
+   "headline": "PBF Energy Management to Participate in Upcoming Industry Conferences",
+   "summary": "PBF Energy Inc. announced that members of its management team will participate in three energy-focused industry conferences in January 2027.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/cts-eventim-uebernimmt-muenchen-ticket-1036856334",
-   "created_at": "2026-12-30T13:01:56Z",
+   "url": "https://www.prnewswire.com/news-releases/pbf-energy-to-participate-in-industry-conferences-302976634.html",
+   "created_at": "2026-12-30T23:02:09Z",
    "symbols": [
-    "EVD"
+    "PBF"
    ],
    "image": ""
   },
   {
-   "headline": "Technoprobe Controlling Shareholder Reorganization",
-   "summary": "Technoprobe's stock performance was noted alongside a reported reorganization of its controlling shareholder's corporate structure.",
+   "headline": "PBF Energy to Release Fourth Quarter 2026 Earnings Results",
+   "summary": "PBF Energy Inc. announced it will release its financial results for the fourth quarter of 2026 on February 11, 2027.",
    "source": "fiscal.ai",
-   "url": "https://it.marketscreener.com/notizie/europa-positiva-in-attesa-dei-verbali-fed-milano-0-2-con-saipem-e-stellantis-ce7959d8df8ff22c",
-   "created_at": "2026-12-30T13:01:54Z",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261230ny28135/pbf-energy-to-release-fourth-quarter-2026-earnings-results",
+   "created_at": "2026-12-30T23:02:09Z",
    "symbols": [
-    "TPRO"
+    "PBF"
    ],
    "image": ""
   },
   {
-   "headline": "Munich Re Releases 24th Interim Report on Share Buyback Program",
-   "summary": "Munich Re has published its 24th interim report detailing share repurchases conducted between December 17 and December 29, 2026.",
+   "headline": "PG&E Mobilizes 4,000 Personnel for Powerful Winter Storm",
+   "summary": "Pacific Gas and Electric Company has deployed approximately 4,000 personnel, including 400 crews, to respond to a severe winter storm.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-cms-muenchener-rueckversicherungs-gesellschaft-aktiengesellschaft-in-muenchen-release-of-a-capital-market-information-1036856282",
-   "created_at": "2026-12-30T13:01:52Z",
+   "url": "https://www.avanza.se/nyheter.html?a=%2Fintervju%2Fforvaltaresset-utser-favoriter-for-2027-troax-gor-mycket-ratt-2026-12-30",
+   "created_at": "2026-12-30T23:02:08Z",
    "symbols": [
-    "MUV2"
+    "PCG.PRA"
    ],
    "image": ""
   },
   {
-   "headline": "Sumitomo Mitsui Banking Corporation to Acquire Controlling Stake in Yes Bank",
-   "summary": "Sumitomo Mitsui Banking Corporation (SMBC) plans to invest up to $5.7 billion to increase its stake in India's Yes Bank to approximately 62%, making the lender a subsidiary.",
+   "headline": "Ecopetrol to Receive COP 9.93 Trillion for Fuel Price Stabilization Fund Obligations",
+   "summary": "Ecopetrol S.A. announced that the Colombian Ministry of Mines and Energy has determined and ordered the payment of Fuel Price Stabilization Fund (FEPC) obligations for the first three quarters of 2026",
    "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/sumitomo-mitsui-to-take-control-of-india-s-yes-bank-ce7959d8de8df427",
-   "created_at": "2026-12-30T13:01:49Z",
+   "url": "https://www.prnewswire.com/news-releases/ecopetrol-group-and-the-national-government-make-progress-on-fepc-obligations-with-payments-for-the-first-three-quarters-of-2026-scheduled-for-2027-302976380.html",
+   "created_at": "2026-12-30T23:02:08Z",
    "symbols": [
-    "SMFG"
+    "EC"
    ],
    "image": ""
   },
   {
-   "headline": "Sierra Secures Investment from SoftBank and Announces Japan Expansion",
-   "summary": "Sierra has secured a new investment from SoftBank Corp. as part of a broader strategy to expand its operations into the Japanese market.",
+   "headline": "AbCellera to Present at the J.P. Morgan Healthcare Conference on January 13, 2027",
+   "summary": "AbCellera Biologics Inc. announced that it will participate in the upcoming J.P. Morgan Healthcare Conference scheduled for January 13, 2027.",
    "source": "fiscal.ai",
-   "url": "https://stockanalysis.com/private/sierra/",
-   "created_at": "2026-12-30T13:01:46Z",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+   "created_at": "2026-12-30T23:02:05Z",
    "symbols": [
-    "9434"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Samsung Electronics Announces 2027 Odyssey Gaming Monitor Lineup for CES 2027",
-   "summary": "Samsung Electronics has unveiled its 2027 Odyssey gaming monitor lineup, featuring six new models to be showcased at CES 2027.",
-   "source": "fiscal.ai",
-   "url": "https://www.morningstar.com/news/pr-newswire/20261230ln27383/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-   "created_at": "2026-12-30T13:01:26Z",
-   "symbols": [
-    "005930"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "TC Energy Corporation Announces Ex-Dividend Date",
-   "summary": "TC Energy Corporation has scheduled its ex-dividend date for December 31, 2026, with a dividend of 0.27901 USD per share.",
-   "source": "fiscal.ai",
-   "url": "https://www.moomoo.com/hans/news/post/1008791372/tc-energy-corporation-to-go-ex-dividend-on-december-31st",
-   "created_at": "2026-12-30T13:01:25Z",
-   "symbols": [
-    "TRP"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "UBS Appointed as Primary Dealer for Greek Government Bonds for 2027",
-   "summary": "UBS has been officially designated as one of the 18 primary dealers for Greek government bonds for the 2027 fiscal year.",
-   "source": "fiscal.ai",
-   "url": "https://www.euro2day.gr/news/market/article/2387010/oi-vasikoi-diapragmateytes-sthn-agora-omologon-gia.html",
-   "created_at": "2026-12-30T13:01:19Z",
-   "symbols": [
-    "UBS"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Copel Completes 2026 Energy Transmission Investment Plan",
-   "summary": "Copel has concluded its 2026 investment plan for electricity transmission, totaling R$ 162 million in upgrades and modernization across seven high-voltage substations in Paraná.",
-   "source": "fiscal.ai",
-   "url": "https://jornaluniao.com.br/noticias/infraestrutura/copel-investe-r-162-milhoes-na-rede-de-transmissao-com-reforco-no-sistema-eletrico-de-londrina/",
-   "created_at": "2026-12-30T12:35:11Z",
-   "symbols": [
-    "ELPC"
+    "ABCL"
    ],
    "image": ""
   }
