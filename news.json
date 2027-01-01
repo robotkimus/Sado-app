@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 05:00",
+ "updated": "2027-01-02 05:30",
  "items": [
   {
    "headline": "Aetna Colleagues Participate in HungerLESS Holidays Program",
@@ -163,6 +163,39 @@
    "created_at": "2026-12-31T13:01:22Z",
    "symbols": [
     "NVDA"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "CME Group Launches 23-Hour Single-Stock Futures",
+   "summary": "CME Group has introduced 23-hour single-stock futures for 55 companies, including SpaceX and Micron, marking the return of this product category to U.S. exchanges.",
+   "source": "fiscal.ai",
+   "url": "https://mlq.ai/news/stocks/?company=micron&page=5&before=2026-07-28_08%3A54%3A35.950989_10982",
+   "created_at": "2027-01-01T20:02:06Z",
+   "symbols": [
+    "CME"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "UnitedHealthcare and AdventHealth Reach Tentative Agreement",
+   "summary": "UnitedHealthcare and the AdventHealth hospital system have reached a tentative agreement to resolve a contract dispute, ensuring continued in-network access for Florida policyholders.",
+   "source": "fiscal.ai",
+   "url": "https://insurancenewsnet.com/oarticle/unitedhealthcare-adventhealth-resolve-dispute-over-costs-ensuring-florida-patient-access",
+   "created_at": "2027-01-01T20:01:40Z",
+   "symbols": [
+    "UNH"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "JPMorgan Chase & Co. Files Voting Rights Notification for AIXTRON SE",
+   "summary": "JPMorgan Chase & Co. disclosed a change in its voting rights holdings in German semiconductor equipment manufacturer AIXTRON SE.",
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036858475",
+   "created_at": "2027-01-01T20:01:35Z",
+   "symbols": [
+    "JPM"
    ],
    "image": ""
   },
@@ -405,39 +438,6 @@
    "created_at": "2027-01-01T14:32:12Z",
    "symbols": [
     "ALK"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "CDK Global Completes Recapitalization Transaction with Brookfield",
-   "summary": "CDK Global, a portfolio company of Brookfield, has finalized a recapitalization transaction to strengthen its financial foundation and extend its debt maturity profile.",
-   "source": "fiscal.ai",
-   "url": "https://businessnewsthisweek.com/business/cdk-substantially-completes-capital-restructuring/",
-   "created_at": "2027-01-01T14:31:54Z",
-   "symbols": [
-    "BBUC"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "HC Wainwright Adjusts Price Target on Seres Therapeutics",
-   "summary": "HC Wainwright has lowered its price target for Seres Therapeutics, Inc. from $12 to $6 while maintaining a Buy rating on the stock.",
-   "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/hc-wainwright-adjusts-price-target-on-seres-therapeutics-to-6-from-12-keeps-buy-rating-ce7959d9db81f22c",
-   "created_at": "2027-01-01T14:06:35Z",
-   "symbols": [
-    "MCRB"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Insider Sale of Optimum Communications, Inc. Shares",
-   "summary": "An insider at Optimum Communications, Inc. sold shares valued at approximately $5.91 million, as disclosed in a recent SEC filing.",
-   "source": "fiscal.ai",
-   "url": "https://www.marketscreener.com/news/optimum-communications-insider-sold-shares-worth-5-910-187-according-to-a-recent-sec-filing-ce7959d9d88ef527",
-   "created_at": "2027-01-01T14:06:17Z",
-   "symbols": [
-    "OPTU"
    ],
    "image": ""
   }
