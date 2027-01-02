@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02 12:00",
+ "updated": "2027-01-02 13:00",
  "items": [
+  {
+   "headline": "CVS Health and Aetna Support Hartford Housing and Food Security Initiatives",
+   "summary": "CVS Health and its subsidiary Aetna announced a $2 million investment to renovate a Hartford housing community and continued their support for local food security programs.",
+   "source": "fiscal.ai",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/helping-hartford-families-put-food-on-the-table-this-holiday-season-1567967",
+   "created_at": "2027-01-02T03:01:36Z",
+   "symbols": [
+    "CVS"
+   ],
+   "image": ""
+  },
   {
    "headline": "ARK Invest Reduces Holdings in Amazon",
    "summary": "ARK Invest's funds, specifically ARKK and ARKW, sold a combined 25,869 shares of Amazon as part of a year-end 2026 portfolio rebalancing.",
@@ -156,13 +167,46 @@
    "image": ""
   },
   {
-   "headline": "BlackRock, Inc. Files Major Holdings Notification for LEG Immobilien SE",
-   "summary": "BlackRock, Inc. disclosed a change in its voting rights holdings in LEG Immobilien SE in a regulatory filing.",
+   "headline": "Ohio Attorney General Announces $160 Million Settlement with Norfolk Southern",
+   "summary": "The Ohio Attorney General has reached a $160 million agreement with Norfolk Southern to address the long-term impacts of the 2023 East Palestine train derailment.",
    "source": "fiscal.ai",
-   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036857600",
-   "created_at": "2026-12-31T16:01:54Z",
+   "url": "https://railfanning.org/2027/01/ohio-secures-160-million-agreement-with-norfolk-southern-over-2023-east-palestine-train-derailment/",
+   "created_at": "2027-01-02T03:01:58Z",
    "symbols": [
-    "BLK"
+    "NSC"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "US President Trump Imposes 15% Import Tariff on Refined Copper",
+   "summary": "Effective January 1, 2027, the United States has implemented a 15% import tariff on refined copper, a move reported to impact mining companies like Freeport-McMoRan.",
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-branche/rohstoffe.htm",
+   "created_at": "2027-01-02T03:01:52Z",
+   "symbols": [
+    "FCX"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "Cisco Systems' 2026 Acquisition Activity in Identity Security",
+   "summary": "Cisco Systems completed two acquisitions in 2026 focused on identity management and agent monitoring, specifically Astrix Security and Galileo.",
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/the-5-billion-race-to-secure-artificial-intelligence",
+   "created_at": "2027-01-02T03:01:48Z",
+   "symbols": [
+    "CSCO"
+   ],
+   "image": ""
+  },
+  {
+   "headline": "KNP Investments Limited Signs Agreement with Marriott International to Debut Marriott Executive Apartments in Kenya",
+   "summary": "Marriott International has entered into an agreement with KNP Investments Limited to introduce the Marriott Executive Apartments brand to Kenya.",
+   "source": "fiscal.ai",
+   "url": "https://www.businessquest.co.ke/category/industries/",
+   "created_at": "2027-01-02T03:01:46Z",
+   "symbols": [
+    "MAR"
    ],
    "image": ""
   },
@@ -394,50 +438,6 @@
    "created_at": "2027-01-01T22:32:57Z",
    "symbols": [
     "CRML"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Director Elizabeth A. Milavsky Exercises Stock Options in Parke Bancorp, Inc.",
-   "summary": "Parke Bancorp, Inc. director Elizabeth A. Milavsky increased her direct ownership in the company by exercising 6,150 stock options.",
-   "source": "fiscal.ai",
-   "url": "https://www.streetinsider.com/SEC+Filings?before_id=27523488",
-   "created_at": "2027-01-01T22:32:24Z",
-   "symbols": [
-    "PKBK"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Freedom Broker Initiates Coverage on MiMedx Group with Buy Rating",
-   "summary": "Freedom Broker analyst Ilya Zubkov initiated coverage on MiMedx Group with a Buy rating and a $4.70 price target.",
-   "source": "fiscal.ai",
-   "url": "https://www.streetinsider.com/Analyst+Comments/Freedom+Broker+Starts+MiMedx+Group+%28MDXG%29+at+Buy/27528899.html?classic=1",
-   "created_at": "2027-01-01T22:32:18Z",
-   "symbols": [
-    "MDXG"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Pathward Announces 2027 Charitable Investment Grant Award Recipients",
-   "summary": "Pathward Financial, Inc. has announced the recipients of its 2027 charitable investment grants, continuing its corporate social responsibility efforts.",
-   "source": "fiscal.ai",
-   "url": "https://www.streetinsider.com/Business+Wire?before_id=27499451",
-   "created_at": "2027-01-01T22:32:10Z",
-   "symbols": [
-    "CASH"
-   ],
-   "image": ""
-  },
-  {
-   "headline": "Canaccord Genuity Corp. Acts as Finder in Honey Badger Silver Inc. Private Placement",
-   "summary": "Canaccord Genuity Corp. served as one of the finders for Honey Badger Silver Inc.'s non-brokered private placement, which closed on December 31, 2026.",
-   "source": "fiscal.ai",
-   "url": "https://www.mining.com/press-release?id=6b36ab66f420187f14300742",
-   "created_at": "2027-01-01T22:32:08Z",
-   "symbols": [
-    "CF"
    ],
    "image": ""
   }
